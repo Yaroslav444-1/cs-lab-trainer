@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <!-- Zero-Network: браузеру заборонено будь-які мережеві запити (fetch/XHR/WebSocket/beacon), зовнішні скрипти, стилі, шрифти й форми. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' file: data:; font-src 'none'; connect-src 'none'; media-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'; form-action 'none'; base-uri 'none'">
+  <meta name="referrer" content="no-referrer">
+  <!-- Заборона індексації пошуковими системами (дублюється в robots.txt). -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="format-detection" content="telephone=no">
+  <title>Тренажер захисту лабораторних · Soft Skills в IT</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app">
+    <noscript>Для роботи тренажера увімкніть JavaScript. Мережа не потрібна.</noscript>
+  </div>
+
+  <!-- Усі дані — локальні JS-файли (а не JSON через fetch), щоб сайт відкривався подвійним кліком через file:// без сервера. -->
+  <script src="data/lab2.js"></script>
+  <script src="data/lab3.js"></script>
+  <script src="data/lab4.js"></script>
+  <script src="data/lab5.js"></script>
+  <script src="data/lab6.js"></script>
+  <script src="data/lab7.js"></script>
+  <script src="data/common.js"></script>
+  <script src="data/glossary.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

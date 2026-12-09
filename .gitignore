@@ -1,0 +1,55 @@
+# У репозиторій потрапляє ЛИШЕ сайт-тренажер (index.html, css/, js/, data/, robots.txt).
+
+# ── Вихідні файли лабораторних і чернетки
+*.doc
+*.docx
+*.odt
+*.rtf
+*.pdf
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+*.drawio
+*.vsdx
+*.c
+*.h
+*.cpp
+*.hpp
+*.cs
+*.py
+*.ipynb
+*.txt
+!robots.txt
+*.md
+!README.md
+lab works/
+labs/
+reports/
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+~$*
+*.tmp
+*.bak
+*.swp
+*draft*
+*чернетк*
+*черновик*
+
+# ── Секрети
+.env
+.env.*
+*.key
+*.pem
+
+# ── Системні файли та інструменти
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.claude/
+node_modules/
